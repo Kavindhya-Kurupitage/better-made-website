@@ -1,0 +1,110 @@
+/* ==========================================================================
+   BETTER MADE — Luxury Design Tokens (Nunito Typography System)
+   ========================================================================== */
+
+:root {
+  /* --- Primary Color System: Deep Cocoa, Espresso, Warm Earth --- */
+  --color-cocoa-950: #0f0807;
+  --color-cocoa-900: #1a0f0d;
+  --color-cocoa-850: #221411;
+  --color-cocoa-800: #2e1a16;
+  --color-cocoa-700: #422923;
+  --color-cocoa-600: #5c3b33;
+  --color-cocoa-500: #7b4f44;
+  --color-cocoa-400: #9a6557;
+
+  /* --- Luxury Metallic & Gold Accents --- */
+  --color-gold-100: #fbf7eb;
+  --color-gold-200: #f5ecc8;
+  --color-gold-300: #e8d696;
+  --color-gold-400: #d4af37;
+  --color-gold-500: #b8902e;
+  --color-gold-600: #8c6c1d;
+  --color-bronze:   #a36838;
+
+  /* --- Light & Cream Neutral Surfaces --- */
+  --color-ivory: #faf7f2;
+  --color-cream: #f4ece1;
+  --color-cream-subtle: #f9f5ee;
+  --color-beige: #e9dfd1;
+  --color-sand: #d7c7b4;
+  --color-border-warm: rgba(92, 59, 51, 0.12);
+  --color-border-gold: rgba(212, 175, 55, 0.3);
+
+  /* --- Typography Colors --- */
+  --color-text-primary: #1a0f0d;
+  --color-text-secondary: #5a443f;
+  --color-text-muted: #8c7771;
+  --color-text-inverse: #faf7f2;
+  --color-text-inverse-muted: #d5c4be;
+  --color-text-gold: #d4af37;
+
+  /* --- Typography Families (Nunito Standard) --- */
+  --font-serif: 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-sans: 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  
+  --fw-light: 300;
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+  --fw-extrabold: 800;
+
+  /* Refined, Elegant Downscaled Typography Scale */
+  --fs-2xs: 0.72rem;
+  --fs-xs: 0.8rem;
+  --fs-sm: 0.88rem;
+  --fs-base: 0.95rem;
+  --fs-md: clamp(1.05rem, 0.98rem + 0.35vw, 1.25rem);
+  --fs-lg: clamp(1.22rem, 1.12rem + 0.5vw, 1.48rem);
+  --fs-xl: clamp(1.42rem, 1.28rem + 0.7vw, 1.85rem);
+  --fs-2xl: clamp(1.75rem, 1.5rem + 1.2vw, 2.35rem);
+  --fs-hero: clamp(2.1rem, 1.75rem + 1.8vw, 3.2rem);
+
+  /* --- Spacing System --- */
+  --space-2xs: 0.25rem;
+  --space-xs: 0.4rem;
+  --space-sm: 0.65rem;
+  --space-md: 0.95rem;
+  --space-lg: 1.35rem;
+  --space-xl: 1.85rem;
+  --space-2xl: 2.75rem;
+  --space-3xl: 3.8rem;
+  --space-4xl: 5.2rem;
+  --space-5xl: 7rem;
+
+  /* --- Shadows & Elevation --- */
+  --shadow-subtle: 0 4px 16px rgba(26, 15, 13, 0.04);
+  --shadow-medium: 0 8px 24px rgba(26, 15, 13, 0.07);
+  --shadow-luxury: 0 16px 40px rgba(26, 15, 13, 0.14);
+  --shadow-gold: 0 8px 25px rgba(212, 175, 55, 0.2);
+  --shadow-dark: 0 20px 50px rgba(0, 0, 0, 0.45);
+
+  /* --- Glassmorphism & Backdrop --- */
+  --glass-light: rgba(250, 247, 242, 0.92);
+  --glass-dark: rgba(15, 8, 7, 0.85);
+  --glass-card: rgba(255, 255, 255, 0.7);
+  --glass-blur: blur(18px);
+  --glass-border-light: 1px solid rgba(255, 255, 255, 0.6);
+  --glass-border-dark: 1px solid rgba(212, 175, 55, 0.2);
+
+  /* --- Transitions & Timings --- */
+  --ease-luxury: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --dur-fast: 200ms;
+  --dur-normal: 350ms;
+  --dur-slow: 600ms;
+
+  /* --- Border Radius --- */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 26px;
+  --radius-full: 9999px;
+
+  /* --- Layout Constraints --- */
+  --container-max: 1240px;
+  --container-narrow: 900px;
+  --header-height: 74px;
+}
